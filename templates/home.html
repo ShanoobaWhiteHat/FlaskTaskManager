@@ -9,11 +9,17 @@
     <h1>
         Task Manager
     </h1>
+    <h2>{{message}}</h2>
+    {% if tasks %}
         <ol>
-    {% for task in tasks %}
+        {% for task in tasks %}
         <li>{{task}}</li>
-    {% endfor %}
-    </ol>
+        {% endfor %}
+        </ol>
+    {% else %}
+    <h3>No Tasks Found</h3>
+    {% endif %}
+
     
 </body>
 </html>
